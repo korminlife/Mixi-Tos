@@ -58,9 +58,9 @@
 
 **When logs are turned on, deleted or edited messages, joins and moderation actions are posted to that server's log channel. We do not keep them in our database.**
 
-- **닫힌 티켓의 대화 기록은 서버가 정한 채널에 파일로 전송되며, 당사는 보관하지 않습니다.**
+- **닫힌 티켓의 대화 기록은 서버가 정한 채널에 파일로 전송되며, 당사는 대화 내용을 보관하지 않습니다. 관리자가 지난 티켓을 볼 수 있도록 티켓 이름, 연 사람과 닫은 사람의 ID·이름, 열고 닫은 시각, 메시지 수, 기록 파일 링크만 저장합니다.**
 
-**Transcripts of closed tickets are sent as a file to the channel the server chose. We do not keep them.**
+**Transcripts of closed tickets are sent as a file to the channel the server chose. We do not keep the conversation. So admins can see past tickets, we only store the ticket name, the IDs and names of who opened and closed it, when it was opened and closed, the message count and a link to the transcript file.**
 
 - **멤버 입장 · 퇴장 정보는 환영 메시지, 자동 역할, 기록 정리에만 사용하고 바로 버립니다.**
 
@@ -122,6 +122,10 @@
 
 **Warnings : Server moderators can remove them.**
 
+- **티켓 기록 · 대시보드 변경 기록 : 90일이 지나면 자동으로 삭제합니다.**
+
+**Ticket records · Dashboard change records : Deleted automatically after 90 days.**
+
 - **서버 설정 : 서버 관리자가 변경하거나 끌 수 있습니다.**
 
 **Server settings : Server admins can change or turn them off.**
@@ -141,6 +145,10 @@
 - **디스코드 접근 토큰은 로그인 직후 폐기하며 저장하지 않습니다.**
 
 **Your Discord access token is revoked right after login and is never stored.**
+
+- **대시보드에서 서버 설정을 바꾸면 누가(ID·이름) 언제 무엇을 바꿨는지 기록하고, 해당 서버의 관리 로그 채널에도 알립니다. 서버 관리자가 확인할 수 있도록 하기 위함입니다.**
+
+**When you change server settings in the dashboard, we record who (ID and name) changed what and when, and post it to that server's moderation log channel, so server admins can review it.**
 
 *****
 
