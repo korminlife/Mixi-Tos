@@ -178,9 +178,9 @@
 
 ## 문의 / Contact
 
-- **약관에 대한 문의는 디스코드에서 `/문의` 명령어를 사용해 주세요.**
+- **약관에 대한 문의는 디스코드에서 `/문의` 명령어를 사용하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요.**
 
-**For questions about these terms, use the `/inquiry` command in Discord.**
+**For questions about these terms, use the `/inquiry` command in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life).**
 
 *****
 
