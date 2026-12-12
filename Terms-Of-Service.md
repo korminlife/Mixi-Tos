@@ -114,9 +114,9 @@
 
 **Songs, lyrics and album art belong to their respective rights holders. Mixi does not store music files or offer downloads.**
 
-- **권리가 침해되었다고 생각하는 권리자는 `/문의` 로 알려 주세요. 확인한 뒤 해당 내용이 나오지 않게 하거나 지우겠습니다.**
+- **권리가 침해되었다고 생각하는 권리자는 `/문의` 나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 알려 주세요. 확인한 뒤 해당 내용이 나오지 않게 하거나 지우겠습니다.**
 
-**If you are a rights holder and believe your rights are being infringed, tell us with `/inquiry`. We will review it and block or remove the content.**
+**If you are a rights holder and believe your rights are being infringed, tell us with `/inquiry` or email [minlife@minimin.life](mailto:minlife@minimin.life). We will review it and block or remove the content.**
 
 - **믹시는 Discord, YouTube, Spotify 가 만들거나 보증하는 서비스가 아닙니다.**
 
