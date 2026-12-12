@@ -266,9 +266,9 @@
 
 **Privacy officer : minlife (Mixi operator)**
 
-- **문의 : 디스코드에서 `/문의` 명령어를 사용해 주세요.**
+- **문의 : 디스코드에서 `/문의` 명령어를 사용하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요.**
 
-**Contact : Use the `/inquiry` command in Discord.**
+**Contact : Use the `/inquiry` command in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life).**
 
 - **당사의 답변으로 해결되지 않으면 아래 기관에 상담이나 신고를 할 수 있습니다.**
 
