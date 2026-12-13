@@ -4,15 +4,15 @@
 >
 > **We only process what we need to provide our features.**
 >
-> 시행일 / Effective date : 2026-12-12
+> 시행일 / Effective date : 2026-12-13
 
 *****
 
 ## 처리 목적 / Why we process data
 
-- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 읽어주기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
+- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 방송 알림, 읽어주기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
 
-**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, chat reading and moderation features that users and server admins ask for.**
+**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, stream alert, chat reading and moderation features that users and server admins ask for.**
 
 - **웹 대시보드 제공 : 로그인한 사람을 확인하고, 권한이 있는 서버만 보여 주기 위해 처리합니다.**
 
@@ -69,6 +69,10 @@
 - **추첨 : 상품과 설명, 연 사람의 ID와 이름, 참여한 사람의 ID·이름·프로필 사진 주소·참여 시각, 당첨자를 저장합니다. 참여자 목록은 서버 멤버가 볼 수 있습니다.**
 
 **Giveaways : We store the prize, description, the host's ID and name, each participant's ID, name, avatar link and join time, and the winners. Server members can see the participant list.**
+
+- **방송 알림 : 서버 관리자가 등록한 치지직·숲·유튜브 채널의 주소·이름·프로필 사진 주소, 알림을 보낼 채널과 부를 역할, 알림 문구, 같은 알림을 두 번 보내지 않기 위한 방송·영상 번호를 저장합니다. 누가 등록했는지는 저장하지 않습니다. 알림을 받을 사람은 디스코드 역할로만 구분하며, 누가 받는지 저장하지 않습니다.**
+
+**Stream alerts : We store the CHZZK, SOOP and YouTube channels a server admin adds (link, name and avatar link), the channel and role used for alerts, the alert text, and stream and video IDs so the same alert isn't sent twice. We do not store who added them. People who want alerts are handled only with Discord roles, and we do not store who they are.**
 
 - **티켓 : 관리자가 지난 티켓을 볼 수 있도록 티켓 이름, 연 사람과 닫은 사람의 ID·이름, 열고 닫은 시각, 메시지 수, 기록 파일 링크를 저장합니다. 대화 내용은 서버가 정한 채널에 파일로 전송되며, 당사 데이터베이스에는 저장하지 않습니다.**
 
@@ -142,6 +146,10 @@
 
 **YouTube · Spotify : Song search terms and links. When you view album art on the dashboard or home page, your browser connects directly to YouTube's and Discord's image servers.**
 
+- **치지직 (네이버) · 숲 (SOOP) · YouTube : 방송 알림을 추가할 때 입력한 검색어와 등록한 채널의 주소·이름만 보냅니다. 서버나 사용자의 정보는 보내지 않습니다. 대시보드에서 채널 사진을 볼 때에는 브라우저가 각 사이트의 이미지 서버에 직접 접속합니다.**
+
+**CHZZK (NAVER) · SOOP · YouTube : Only the words you type to find a channel, and the link or name of channels added to stream alerts. We do not send any server or user information. When you view channel pictures on the dashboard, your browser connects directly to each site's image server.**
+
 - **LRCLIB (lrclib.net) : 가사를 찾을 곡 제목과 가수**
 
 **LRCLIB (lrclib.net) : Song title and artist used to find lyrics**
@@ -169,6 +177,10 @@
 - **추첨 · 티켓 기록 : 끝나거나 닫힌 뒤 90일이 지나면 자동으로 삭제합니다. 추첨은 봇이 서버에서 나가면 바로 삭제합니다.**
 
 **Giveaways · Ticket records : Deleted automatically 90 days after they end or close. Giveaways are also deleted right away when the bot leaves the server.**
+
+- **방송 알림 : 서버 관리자가 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Stream alerts : Kept until a server admin deletes them, and deleted right away when the bot leaves the server.**
 
 - **생일 : `/생일 삭제` 로 직접 삭제할 때까지 보관합니다.**
 
@@ -218,9 +230,9 @@
 
 ## 이용자의 권리 / Your rights
 
-- **언제든지 본인의 데이터를 보거나 고치거나 삭제해 달라고 하거나, 처리를 멈춰 달라고 요청할 수 있습니다. 디스코드에서 `/문의` 로 요청해 주세요. 본인 확인 후 10일 안에 처리하고 결과를 알려 드립니다.**
+- **언제든지 본인의 데이터를 보거나 고치거나 삭제해 달라고 하거나, 처리를 멈춰 달라고 요청할 수 있습니다. 디스코드에서 `/문의` 로 요청하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요. 본인 확인 후 10일 안에 처리하고 결과를 알려 드립니다.**
 
-**You can ask at any time to see, correct or delete your data, or to stop processing it. Send a request with `/inquiry` in Discord. Once we confirm it's you, we will handle it and reply within 10 days.**
+**You can ask at any time to see, correct or delete your data, or to stop processing it. Send a request with `/inquiry` in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life). Once we confirm it's you, we will handle it and reply within 10 days.**
 
 - **보호자(법정대리인)나 위임을 받은 사람도 대신 요청할 수 있습니다.**
 
