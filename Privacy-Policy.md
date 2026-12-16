@@ -4,7 +4,7 @@
 >
 > **We only process what we need to provide our features.**
 >
-> 시행일 / Effective date : 2026-12-13
+> 시행일 / Effective date : 2026-12-16
 
 *****
 
@@ -74,6 +74,18 @@
 
 **Stream alerts : We store the CHZZK, SOOP and YouTube channels a server admin adds (link, name and avatar link), the channel and role used for alerts, the alert text, and stream and video IDs so the same alert isn't sent twice. We do not store who added them. People who want alerts are handled only with Discord roles, and we do not store who they are.**
 
+- **예약 공지 : 서버 관리자가 적은 공지 내용, 올릴 시간과 채널, 부를 역할을 저장합니다. 누가 예약했는지는 저장하지 않습니다.**
+
+**Scheduled posts : We store the text a server admin writes, when and where to post it, and the role to ping. We do not store who scheduled it.**
+
+- **개인 음성방 : 열려 있는 방의 채널 번호와 방장의 디스코드 사용자 ID 를 저장합니다.**
+
+**Personal voice rooms : We store the channel ID of open rooms and the room owner's Discord user ID.**
+
+- **자동 차단 : 디스코드의 자동 차단(AutoMod) 기능을 설정만 해 줍니다. 막힌 메시지를 믹시가 읽거나 저장하지 않으며, 금지어 목록은 디스코드에 저장됩니다.**
+
+**Auto block : Mixi only sets up Discord's own AutoMod. Mixi does not read or store blocked messages, and the word list is stored by Discord.**
+
 - **티켓 : 관리자가 지난 티켓을 볼 수 있도록 티켓 이름, 연 사람과 닫은 사람의 ID·이름, 열고 닫은 시각, 메시지 수, 기록 파일 링크를 저장합니다. 대화 내용은 서버가 정한 채널에 파일로 전송되며, 당사 데이터베이스에는 저장하지 않습니다.**
 
 **Tickets : So admins can see past tickets, we store the ticket name, the IDs and names of who opened and closed it, when it was opened and closed, the message count and a link to the transcript file. The conversation is sent as a file to the channel the server chose; we do not keep it in our database.**
@@ -106,9 +118,13 @@
 
 **Server logs : When a server admin turns logs on, deleted or edited messages, joins and leaves, and moderation actions are posted to that server's log channel. We do not keep them in our database.**
 
-- **멤버 입장 · 퇴장 정보는 환영 메시지, 자동 역할, 기록 정리에만 사용하고 바로 버립니다.**
+- **멤버 입장 · 퇴장 정보는 환영 메시지, 퇴장 메시지, 자동 역할, 기록 정리에만 사용하고 바로 버립니다.**
 
-**Member join and leave events are used only for welcome messages, auto roles and data cleanup, then discarded right away.**
+**Member join and leave events are used only for welcome messages, leave messages, auto roles and data cleanup, then discarded right away.**
+
+- **입장 로그를 켠 서버에서는 초대한 사람과 초대 링크, 계정 생성일을 로그 채널에 보여 줍니다. 초대 링크 정보는 비교를 위해 메모리에만 잠시 두고 저장하지 않습니다.**
+
+**In servers with the join log on, the inviter, invite link and account creation date are shown in the log channel. Invite link data is held in memory only for comparison and never stored.**
 
 - **접속 주소(IP) : 대시보드에 요청이 지나치게 많은지 확인하는 동안만 메모리에 두고 저장하지 않습니다.**
 
@@ -181,6 +197,14 @@
 - **방송 알림 : 서버 관리자가 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다.**
 
 **Stream alerts : Kept until a server admin deletes them, and deleted right away when the bot leaves the server.**
+
+- **예약 공지 : 서버 관리자가 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Scheduled posts : Kept until a server admin deletes them, and deleted right away when the bot leaves the server.**
+
+- **개인 음성방 : 모두 나가서 방이 사라지면 바로 삭제합니다.**
+
+**Personal voice rooms : Deleted as soon as everyone leaves and the room disappears.**
 
 - **생일 : `/생일 삭제` 로 직접 삭제할 때까지 보관합니다.**
 
