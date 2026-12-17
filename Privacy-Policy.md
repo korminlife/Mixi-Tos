@@ -4,7 +4,7 @@
 >
 > **We only process what we need to provide our features.**
 >
-> 시행일 / Effective date : 2026-12-16
+> 시행일 / Effective date : 2026-12-17
 
 *****
 
@@ -82,6 +82,14 @@
 
 **Personal voice rooms : We store the channel ID of open rooms and the room owner's Discord user ID.**
 
+- **입장 인증 : 서버 관리자가 정한 인증 채널, 인증 역할, 안내 글, 계정 나이 조건을 저장합니다. 누가 인증했는지는 저장하지 않으며, 인증 역할로만 표시됩니다.**
+
+**Verification : We store the verify channel, verified role, button text and account age limit that a server admin sets. We do not store who verified; it is shown only by the verified role.**
+
+- **주간 카드 : 주간 카드를 켠 서버에서만, 그 주의 멤버별 메시지 수와 통화 시간, 들어오고 나간 멤버 수, 재생된 노래 제목과 횟수를 저장합니다. 메시지 내용은 저장하지 않습니다.**
+
+**Weekly card : Only in servers with weekly cards on, we store each member's message count and voice time for the week, how many members joined and left, and the titles and play counts of songs played. We never store message text.**
+
 - **자동 차단 : 디스코드의 자동 차단(AutoMod) 기능을 설정만 해 줍니다. 막힌 메시지를 믹시가 읽거나 저장하지 않으며, 금지어 목록은 디스코드에 저장됩니다.**
 
 **Auto block : Mixi only sets up Discord's own AutoMod. Mixi does not read or store blocked messages, and the word list is stored by Discord.**
@@ -118,9 +126,9 @@
 
 **Server logs : When a server admin turns logs on, deleted or edited messages, joins and leaves, and moderation actions are posted to that server's log channel. We do not keep them in our database.**
 
-- **멤버 입장 · 퇴장 정보는 환영 메시지, 퇴장 메시지, 자동 역할, 기록 정리에만 사용하고 바로 버립니다.**
+- **멤버 입장 · 퇴장 정보는 환영 메시지, 퇴장 메시지, 자동 역할, 기록 정리, 주간 카드의 입장 · 퇴장 수에만 사용하고 바로 버립니다.**
 
-**Member join and leave events are used only for welcome messages, leave messages, auto roles and data cleanup, then discarded right away.**
+**Member join and leave events are used only for welcome messages, leave messages, auto roles, data cleanup and the join/leave counts on weekly cards, then discarded right away.**
 
 - **입장 로그를 켠 서버에서는 초대한 사람과 초대 링크, 계정 생성일을 로그 채널에 보여 줍니다. 초대 링크 정보는 비교를 위해 메모리에만 잠시 두고 저장하지 않습니다.**
 
@@ -205,6 +213,10 @@
 - **개인 음성방 : 모두 나가서 방이 사라지면 바로 삭제합니다.**
 
 **Personal voice rooms : Deleted as soon as everyone leaves and the room disappears.**
+
+- **주간 카드 : 3주가 지나면 자동으로 삭제합니다. 서버를 나간 멤버의 기록은 바로 지우고, 주간 카드를 끄거나 봇이 서버에서 나가면 그 서버의 기록을 모두 바로 삭제합니다.**
+
+**Weekly card : Deleted automatically after 3 weeks. A member's stats are deleted once they leave the server, and all of a server's stats are deleted right away when weekly cards are turned off or the bot leaves.**
 
 - **생일 : `/생일 삭제` 로 직접 삭제할 때까지 보관합니다.**
 
