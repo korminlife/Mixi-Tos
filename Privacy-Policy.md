@@ -1,10 +1,34 @@
 # 믹시 - mixi | 개인정보 처리방침
 
-> **당사는 기능을 제공하는 데 꼭 필요한 정보만 처리합니다.**
+> **믹시는 기능을 제공하는 데 꼭 필요한 정보만 처리합니다.**
 >
 > **We only process what we need to provide our features.**
 >
-> 시행일 / Effective date : 2026-12-17
+> 시행일 / Effective date : 2027-01-01
+>
+> 2026-12-31까지는 [이전 버전](https://github.com/korminlife/Mixi-Tos/blob/main/old/Privacy-Policy-2026-12-17.md)이 적용됩니다. / Until 2026-12-31, the [previous version](https://github.com/korminlife/Mixi-Tos/blob/main/old/Privacy-Policy-2026-12-17.md) applies.
+
+믹시 운영자 minlife(이하 '믹시')는 디스코드 봇 믹시와 웹 대시보드 이용자의 개인정보를 「개인정보 보호법」에 따라 처리합니다. 같은 법 제30조에 따라 개인정보를 어떻게 처리하고 보호하는지 알리고, 관련 문의를 빠르게 처리하기 위해 이 개인정보 처리방침을 공개합니다. 한국어와 영어 내용이 다르면 한국어를 따릅니다.
+
+minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of people who use the Mixi Discord bot and web dashboard under Korea's Personal Information Protection Act (PIPA). We publish this policy under Article 30 of PIPA to explain how we handle and protect personal data and to deal with questions quickly. If the Korean and English versions differ, the Korean version applies.
+
+**목차 / Contents**
+
+- [처리 목적 / Why we process data](#처리-목적--why-we-process-data)
+- [처리 항목과 법적 근거 / Data items and legal basis](#처리-항목과-법적-근거--data-items-and-legal-basis)
+- [믹시가 저장하는 데이터 목록 / List of data we store](#믹시가-저장하는-데이터-목록--list-of-data-we-store)
+- [운영자 채널로 전송되는 기록 / Records sent to the operator's channels](#운영자-채널로-전송되는-기록--records-sent-to-the-operators-channels)
+- [저장하지 않는 데이터 / Data we do not store](#저장하지-않는-데이터--data-we-do-not-store)
+- [제3자 제공 / Sharing with others](#제3자-제공--sharing-with-others)
+- [처리위탁과 국외 이전 / Processors and overseas transfer](#처리위탁과-국외-이전--processors-and-overseas-transfer)
+- [이용자 정보를 보내지 않는 외부 서비스 / Services that receive no user information](#이용자-정보를-보내지-않는-외부-서비스--services-that-receive-no-user-information)
+- [보관 기간과 삭제 / Retention and deletion](#보관-기간과-삭제--retention-and-deletion)
+- [웹 대시보드와 쿠키 / Web dashboard and cookies](#웹-대시보드와-쿠키--web-dashboard-and-cookies)
+- [이용자의 권리 / Your rights](#이용자의-권리--your-rights)
+- [만 14세 미만 / Children under 14](#만-14세-미만--children-under-14)
+- [안전하게 지키는 방법 / How we protect data](#안전하게-지키는-방법--how-we-protect-data)
+- [담당자와 문의 / Contact](#담당자와-문의--contact)
+- [변경 안내 / Changes](#변경-안내--changes)
 
 *****
 
@@ -26,13 +50,47 @@
 
 **We do not use data for any other purpose, including ads, sale or training AI models.**
 
+- **목적이 바뀌면 「개인정보 보호법」 제18조에 따라 별도 동의를 받는 등 필요한 조치를 먼저 합니다.**
+
+**If a purpose changes, we will first take the steps required by Article 18 of PIPA, such as asking for separate consent.**
+
 *****
 
-## 당사가 저장하는 데이터 목록 / List of data we store
+## 처리 항목과 법적 근거 / Data items and legal basis
 
-> **아래 정보는 디스코드 사용자 ID 또는 서버 ID 와 함께 저장됩니다. 이름이나 프로필 사진 주소까지 저장하는 경우는 따로 적었습니다. 이메일과 서버 멤버 목록은 저장하지 않습니다.**
+> **아래 개인정보는 「개인정보 보호법」에 따라 동의 없이 처리하며, 목적에 필요한 최소한의 정보만 처리합니다. 자세한 저장 항목은 다음 목록에 있습니다.**
 >
-> **The data below is stored with a Discord user ID and/or server ID. Where we also store a name or avatar link, we say so. We do not store email addresses or server member lists.**
+> **The personal data below is processed without consent, as PIPA allows, and is limited to the minimum needed. The next section lists what we store in detail.**
+
+| 법적 근거 | 처리 목적 | 처리 항목 |
+| --- | --- | --- |
+| 제15조제1항제4호 (계약 체결·이행) | 본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역) | 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 |
+| 제15조제1항제4호 (계약 체결·이행) | 웹 대시보드 로그인과 권한 확인 | 디스코드 사용자 ID, 이름, 프로필 사진, 디스코드 언어, 참여한 서버 목록 |
+| 제15조제1항제4호 (계약 체결·이행) | 문의 답변 | 디스코드 문의: 사용자 ID, 서버 ID, 디스코드 언어, 전송 시각, 내용 / 메일 문의: 이메일 주소, 보낸 사람 이름, 내용 |
+| 제15조제1항제6호 (정당한 이익) | 서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기) | 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임 |
+| 제15조제1항제6호 (정당한 이익) | 오류 해결, 악용 방지, 대시보드 접근 관리 | 오류 내용에 포함된 사용자 ID, 대시보드 접속 주소(IP, 저장하지 않음), 대시보드 사용을 허용한 사람의 ID·이름과 허용한 날짜 |
+| 제15조제1항제6호 (정당한 이익) | 방송 알림 제공 | 방송인이 공개한 채널의 주소·이름·프로필 사진 주소 |
+
+| Legal basis (PIPA) | Purpose | Items |
+| --- | --- | --- |
+| Art. 15(1)4 (contract) | Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation) | Discord user ID, name, avatar link, what you register or type, time of use |
+| Art. 15(1)4 (contract) | Dashboard login and permission checks | Discord user ID, name, avatar, Discord language, list of servers you're in |
+| Art. 15(1)4 (contract) | Answering inquiries | In Discord: user ID, server ID, Discord language, time sent, message / By email: email address, sender name, message |
+| Art. 15(1)6 (legitimate interests) | Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading) | Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud |
+| Art. 15(1)6 (legitimate interests) | Fixing errors, preventing abuse, managing dashboard access | User IDs in error details, dashboard IP address (not stored), ID and name of people allowed to use the dashboard and the date |
+| Art. 15(1)6 (legitimate interests) | Stream alerts | Links, names and avatar links of channels that streamers have made public |
+
+- **동의가 필요한 처리를 새로 시작할 때에는 먼저 동의를 받고, 그 항목을 여기에 따로 적습니다.**
+
+**If we start any processing that needs consent, we will ask first and list it here separately.**
+
+*****
+
+## 믹시가 저장하는 데이터 목록 / List of data we store
+
+> **아래 정보는 디스코드 사용자 ID 또는 서버 ID 와 함께 저장됩니다. 이름이나 프로필 사진 주소까지 저장하는 경우는 따로 적었습니다. 데이터베이스에 이메일과 서버 멤버 목록은 저장하지 않습니다.**
+>
+> **The data below is stored with a Discord user ID and/or server ID. Where we also store a name or avatar link, we say so. We do not store email addresses or server member lists in our database.**
 
 - **서버 설정 : 서버 관리자가 설정한 언어, 로그·환영·음악·티켓·생일 채널, 환영 메시지, 역할, DJ 설정, 경고 처벌과 티켓 패널을 보낸 사람의 이름을 저장합니다.**
 
@@ -94,7 +152,7 @@
 
 **Auto block : Mixi only sets up Discord's own AutoMod. Mixi does not read or store blocked messages, and the word list is stored by Discord.**
 
-- **티켓 : 관리자가 지난 티켓을 볼 수 있도록 티켓 이름, 연 사람과 닫은 사람의 ID·이름, 열고 닫은 시각, 메시지 수, 기록 파일 링크를 저장합니다. 대화 내용은 서버가 정한 채널에 파일로 전송되며, 당사 데이터베이스에는 저장하지 않습니다.**
+- **티켓 : 관리자가 지난 티켓을 볼 수 있도록 티켓 이름, 연 사람과 닫은 사람의 ID·이름, 열고 닫은 시각, 메시지 수, 기록 파일 링크를 저장합니다. 대화 내용은 서버가 정한 채널에 파일로 전송되며, 믹시 데이터베이스에는 저장하지 않습니다.**
 
 **Tickets : So admins can see past tickets, we store the ticket name, the IDs and names of who opened and closed it, when it was opened and closed, the message count and a link to the transcript file. The conversation is sent as a file to the channel the server chose; we do not keep it in our database.**
 
@@ -106,23 +164,27 @@
 
 ## 운영자 채널로 전송되는 기록 / Records sent to the operator's channels
 
-> **아래 기록은 오류를 고치고 악용을 막기 위해 봇 운영자만 볼 수 있는 비공개 디스코드 채널로 전송됩니다. 당사 데이터베이스에는 저장하지 않습니다.**
+> **아래 기록은 오류를 고치고 악용을 막기 위해 봇 운영자만 볼 수 있는 비공개 디스코드 채널로 전송됩니다. 믹시 데이터베이스에는 저장하지 않습니다.**
 >
 > **The records below are sent to private Discord channels that only the bot operator can see, to fix errors and prevent abuse. They are not kept in our database.**
 
-- **문의 : 문의한 사람의 이름·ID·프로필, 서버 이름·ID, 디스코드 언어, 전송 시각, 내용. 답장하는 데에만 사용합니다.**
+- **문의 : 답장할 수 있도록 문의한 사람의 사용자 ID와 서버 ID, 디스코드 언어, 전송 시각, 내용만 받습니다. 사용자 이름, 프로필, 서버 이름은 수집하지 않습니다.**
 
-**Inquiries : The sender's name, ID and profile, server name and ID, Discord language, the time sent and the message. Used only to reply.**
+**Inquiries : So we can reply, we receive only the sender's user ID, server ID, Discord language, the time sent and the message. We do not collect the user's name, profile or the server name.**
 
-- **오류 기록 : 오류가 나면 원인을 찾기 위한 오류 내용이 남으며, 사용자 ID나 서버 ID가 들어갈 수 있습니다. 오류 기록은 봇이 실행되는 컴퓨터에도 파일로 남습니다.**
+- **메일 문의 : 메일로 문의하면 이메일 주소, 보낸 사람 이름, 내용이 디스코드가 아닌 운영자의 메일함에 남습니다. 답장하는 데에만 사용합니다.**
 
-**Error records : When something fails, error details are kept to find the cause and may include a user or server ID. They are also kept as files on the computer running the bot.**
+**Email inquiries : If you email us, your email address, sender name and message stay in the operator's mailbox, not in Discord. Used only to reply.**
+
+- **오류 기록 : 오류가 나면 원인을 찾기 위한 오류 내용이 남으며, 사용자 ID나 서버 ID가 들어갈 수 있습니다. 오류 기록은 봇이 실행되는 위어드호스트 서버에도 파일로 남습니다.**
+
+**Error records : When something fails, error details are kept to find the cause and may include a user or server ID. They are also kept as files on the WeirdHost server running the bot.**
 
 *****
 
 ## 저장하지 않는 데이터 / Data we do not store
 
-- **서버 로그 : 서버 관리자가 로그 기능을 켜면 삭제·수정된 메시지, 입장·퇴장, 관리 기록이 해당 서버의 로그 채널에 올라갑니다. 당사 데이터베이스에는 저장하지 않습니다.**
+- **서버 로그 : 서버 관리자가 로그 기능을 켜면 삭제·수정된 메시지, 입장·퇴장, 관리 기록이 해당 서버의 로그 채널에 올라갑니다. 믹시 데이터베이스에는 저장하지 않습니다.**
 
 **Server logs : When a server admin turns logs on, deleted or edited messages, joins and leaves, and moderation actions are posted to that server's log channel. We do not keep them in our database.**
 
@@ -134,33 +196,77 @@
 
 **In servers with the join log on, the inviter, invite link and account creation date are shown in the log channel. Invite link data is held in memory only for comparison and never stored.**
 
-- **접속 주소(IP) : 대시보드에 요청이 지나치게 많은지 확인하는 동안만 메모리에 두고 저장하지 않습니다.**
+- **접속 주소(IP) : 디스코드에서 봇을 사용할 때에는 접속 주소를 받지 않습니다. 웹 대시보드에서는 요청이 지나치게 많은지 확인하는 동안만 메모리에 두고 저장하지 않습니다.**
 
-**IP address : Kept in memory only while we check for too many dashboard requests, and never stored.**
+**IP address : We do not receive your IP address when you use the bot in Discord. On the web dashboard, it is kept in memory only while we check for too many dashboard requests, and never stored.**
 
 *****
 
-## 외부 서비스와 국외 이전 / Third-party services and overseas transfer
+## 제3자 제공 / Sharing with others
 
-> **당사는 데이터를 판매하지 않으며, 법에 따라 요구받은 경우를 빼고는 아래 목적 외에 누구에게도 제공하지 않습니다. 아래 서비스는 해외에서 운영될 수 있으며, 기능을 쓰는 순간 인터넷으로 전송됩니다. 각 서비스의 보관 기간은 그 서비스의 개인정보 처리방침을 따릅니다.**
+- **믹시는 개인정보를 판매하지 않으며, 외부 회사에 그 회사의 목적을 위해 제공하지 않습니다.**
+
+**We never sell personal data or give it to outside companies for their own purposes.**
+
+- **예외로 법률에 특별한 규정이 있거나 수사기관이 영장 등 법이 정한 절차에 따라 요구하면, 「개인정보 보호법」 제17조제1항제2호 또는 제18조제2항에 따라 필요한 범위만 제공할 수 있습니다.**
+
+**The exception is when a law specifically requires it or investigators ask through a legal process such as a warrant. We may then provide only what is necessary under Article 17(1)2 or 18(2) of PIPA.**
+
+- **기능의 특성상 같은 서버의 멤버나 서버 관리자에게 보이는 정보(생일, 투표 선택, 추첨 참여자, 티켓 기록, 서버 로그)는 각 항목에 누가 볼 수 있는지 적었습니다.**
+
+**Some features show data to members or admins of the same server (birthdays, poll votes, giveaway participants, ticket records, server logs). Each item in this policy says who can see it.**
+
+*****
+
+## 처리위탁과 국외 이전 / Processors and overseas transfer
+
+> **믹시는 봇과 웹 대시보드를 운영하기 위해 아래 국내 업체에 개인정보 처리 업무를 맡깁니다. (「개인정보 보호법」 제26조)**
 >
-> **We never sell data, and we share nothing beyond the purposes below unless the law requires it. These services may operate outside Korea, and data is sent over the internet when you use the feature. How long each service keeps data depends on its own privacy policy.**
+> **We use the Korean company below to run the bot and the web dashboard. (PIPA Article 26)**
 
-- **Discord (Discord Inc., 미국) : 봇이 동작하는 곳입니다. 봇이 보내는 메시지와 위의 운영자 채널 기록이 Discord 에 보관됩니다.**
+| 위탁받는 자 (수탁자) | 위탁 업무 | 처리 항목 | 보유·이용 기간 |
+| --- | --- | --- | --- |
+| 위어드호스트 (WeirdHost, 고객센터 1666-1629) | 봇과 웹 대시보드가 실행되는 서버 호스팅 | 봇과 대시보드가 실행되는 동안 서버를 거치는 정보, 대시보드 접속 주소(IP, 믹시는 저장하지 않음), 서버에 파일로 남는 오류 기록 | 서버 이용이 끝날 때까지 (오류 기록은 아래 기간까지) |
 
-**Discord (Discord Inc., USA) : Where the bot runs. Messages sent by the bot and the operator channel records above are kept on Discord.**
+| Processor | Work | Items | Retention |
+| --- | --- | --- | --- |
+| WeirdHost (support 1666-1629, Korea) | Hosting the server that runs the bot and the web dashboard | Data that passes through the server while the bot and dashboard run, dashboard IP addresses (not stored by Mixi), and error records kept as files | Until we stop using the server (error records: the periods below) |
 
-- **MongoDB Atlas (MongoDB, Inc., 미국) : '당사가 저장하는 데이터 목록'의 정보를 보관하는 클라우드 데이터베이스입니다. 아래 보관 기간 동안 보관합니다.**
+- **위어드호스트가 다시 업무를 맡기는 곳(클라우드·네트워크 업체 등)은 [위어드호스트 개인정보 처리방침](https://weirdhost.xyz/elementor-1142/)에서 볼 수 있습니다.**
 
-**MongoDB Atlas (MongoDB, Inc., USA) : The cloud database that holds everything in "List of data we store", for the retention periods below.**
+**The companies WeirdHost uses in turn (such as cloud and network providers) are listed in the [WeirdHost Privacy Policy](https://weirdhost.xyz/elementor-1142/).**
 
-- **Google 번역 (Google LLC, 미국) : 번역 명령어로 번역할 글, 영어 사용자에게 보여줄 공지사항**
+> **믹시는 서비스 제공 계약을 이행하는 데 필요한 처리위탁과 보관을 위해 아래와 같이 개인정보를 국외로 이전합니다. (「개인정보 보호법」 제26조, 제28조의8제1항제3호)**
+>
+> **We transfer personal data overseas as shown below, for processing and storage needed to provide the service. (PIPA Articles 26 and 28-8(1)3)**
 
-**Google Translate (Google LLC, USA) : Text you translate, and announcements shown to English users**
+| 이전받는 자 (수탁자) · 연락처 | 이전 국가 | 이전 항목 | 이용 목적 (위탁 업무) | 이전 시기와 방법 | 보유·이용 기간 |
+| --- | --- | --- | --- | --- | --- |
+| MongoDB, Inc. (privacy@mongodb.com) | 미국 | '믹시가 저장하는 데이터 목록'의 정보 | 데이터베이스(MongoDB Atlas) 보관 | 기능을 사용할 때마다 암호화된 인터넷 연결로 전송 | 아래 '보관 기간과 삭제'의 기간까지 |
+| Discord Inc. (privacy@discord.com) | 미국 | 봇이 보내는 메시지에 포함된 정보, 운영자 채널로 전송되는 기록 | 봇 메시지 전송과 운영자 채널 기록 보관 | 기능을 사용하거나 문의·오류가 생길 때마다 암호화된 인터넷 연결로 전송 | 운영자 채널 기록은 아래 기간까지, 그 밖의 메시지는 서버나 이용자가 지울 때까지 |
+| Google LLC (googlekrsupport@google.com) | 미국 | 번역할 글, 읽어주기 채널의 메시지, 이름 읽기를 켠 경우 닉네임 | 번역(Google 번역)과 음성 변환(Google TTS) | 번역하거나 메시지를 읽을 때마다 암호화된 인터넷 연결로 전송 | 믹시는 변환 후 저장하지 않음. Google의 보관 기간은 [Google 개인정보처리방침](https://policies.google.com/privacy)을 따름 |
 
-- **Google TTS (Google LLC, 미국) : 읽어주기 채널에서 읽을 메시지. 이름을 읽도록 설정하면 닉네임도 함께 전송됩니다.**
+| Recipient (processor) · Contact | Country | Items | Purpose | When and how | Retention |
+| --- | --- | --- | --- | --- | --- |
+| MongoDB, Inc. (privacy@mongodb.com) | USA | Everything in "List of data we store" | Database storage (MongoDB Atlas) | Each time a feature is used, over an encrypted internet connection | Until the periods in "Retention and deletion" below |
+| Discord Inc. (privacy@discord.com) | USA | Data in messages the bot sends, and records sent to the operator's channels | Delivering bot messages and keeping operator channel records | Each time a feature is used or an inquiry or error occurs, over an encrypted internet connection | Operator channel records: the periods below. Other messages: until the server or user deletes them |
+| Google LLC (googlekrsupport@google.com) | USA | Text to translate, messages in the chat reading channel, and nicknames if reading names is on | Translation (Google Translate) and speech (Google TTS) | Each time text is translated or read, over an encrypted internet connection | We keep nothing after conversion. Google's retention follows [Google's Privacy Policy](https://policies.google.com/privacy) |
 
-**Google TTS (Google LLC, USA) : Messages read aloud in the chat reading channel, and nicknames if reading names is turned on**
+- **이전을 거부하는 방법 : Google 로 보내는 것을 원하지 않으면 번역 명령어를 쓰지 않고, 읽어주기 채널에 메시지를 보내지 않으면 됩니다. 이 경우 그 기능만 쓸 수 없습니다. Discord 와 MongoDB Atlas 는 봇이 동작하는 데 꼭 필요하므로, 원하지 않으면 믹시 사용을 멈추고 `/문의` 나 메일로 삭제와 처리 정지를 요청해 주세요. 이 경우 믹시의 기능을 쓸 수 없습니다.**
+
+**How to refuse : To avoid sending data to Google, don't use the translate command or write in the chat reading channel; only those features become unavailable. Discord and MongoDB Atlas are essential to the bot, so if you object to those, please stop using Mixi and ask us through `/inquiry` or email to delete your data and stop processing it. You won't be able to use Mixi's features.**
+
+- **위탁받는 곳이나 위탁 업무가 바뀌면 지체 없이 이 문서에 공개합니다.**
+
+**If a processor or its work changes, we will update this page without delay.**
+
+*****
+
+## 이용자 정보를 보내지 않는 외부 서비스 / Services that receive no user information
+
+> **아래 서비스에는 기능에 필요한 정보만 보내며, 누가 사용했는지 알 수 있는 이름이나 사용자 ID는 보내지 않습니다.**
+>
+> **We send these services only what the feature needs, never a name or user ID that shows who used it.**
 
 - **음악 서버 (외부에서 운영하는 Lavalink 서버) : 노래 검색어와 주소, 서버 ID, 봇의 음성 연결 정보. 신청한 사람의 정보는 보내지 않습니다.**
 
@@ -182,13 +288,17 @@
 
 **Korean Discord List (koreanbots.dev) : Only the number of servers Mixi is in**
 
-- **전송을 원하지 않으면 해당 기능을 사용하지 않으면 됩니다. 이 경우 그 기능만 쓸 수 없습니다. Discord 와 MongoDB Atlas 는 봇이 동작하는 데 꼭 필요하므로, 원하지 않으면 믹시 사용을 멈추고 삭제를 요청해 주세요.**
+- **브라우저가 이미지 서버에 직접 접속할 때에는 일반적인 웹사이트 접속처럼 접속 주소(IP)와 브라우저 정보가 해당 서비스에 전달될 수 있습니다.**
 
-**If you do not want this, simply don't use the feature; only that feature becomes unavailable. Discord and MongoDB Atlas are essential to the bot, so if you object to those, please stop using Mixi and ask us to delete your data.**
+**When your browser connects directly to an image server, that service may receive your IP address and browser details, as with any website visit.**
 
 *****
 
 ## 보관 기간과 삭제 / Retention and deletion
+
+- **삭제 원칙 : 보관 기간이 지나거나 목적을 이뤄 필요 없어진 개인정보는 지체 없이 삭제합니다. 다른 법에 따라 더 보관해야 하면 다른 정보와 분리해 보관합니다.**
+
+**Our rule : Personal data is deleted without delay once its retention period ends or it is no longer needed. If another law requires us to keep it longer, we store it separately.**
 
 - **재생 기록 : 서버마다 최근 100곡만 남기고 오래된 기록은 자동으로 삭제합니다.**
 
@@ -230,13 +340,33 @@
 
 **Warnings : Kept until a server moderator removes them.**
 
-- **투표 · 서버 설정 : 봇을 사용하는 동안 보관하며, 요청하면 삭제합니다. 봇이 서버에서 나가도 다시 초대할 때를 위해 서버 설정과 경고는 남으며, 서버 소유자가 요청하면 삭제합니다.**
+- **투표 : 투표가 끝난 뒤 90일이 지나면 자동으로 삭제합니다.**
 
-**Polls · Server settings : Kept while the bot is in use and deleted on request. If the bot leaves, server settings and warnings remain in case it is invited back, and are deleted if the server owner asks.**
+**Polls : Deleted automatically 90 days after they end.**
 
-- **운영자 채널 기록 : 오류 확인과 악용 방지에 필요한 동안 보관하며, 요청하면 삭제합니다.**
+- **서버 설정 : 봇을 사용하는 동안 보관합니다.**
 
-**Operator channel records : Kept while needed to fix errors and prevent abuse, and deleted on request.**
+**Server settings : Kept while the bot is in use.**
+
+- **봇이 서버에서 나간 경우 : 다시 초대할 때를 위해 서버 설정, 경고, 재생 기록을 1년 동안 보관한 뒤 자동으로 삭제합니다. 서버 소유자가 요청하면 그 전에 삭제합니다.**
+
+**If the bot leaves a server : Server settings, warnings and play history are kept for 1 year in case it is invited back, then deleted automatically. They are deleted sooner if the server owner asks.**
+
+- **대시보드 사용 허용 목록 : 운영자가 허용을 취소할 때까지 보관합니다.**
+
+**Dashboard access list : Kept until the operator removes the person's access.**
+
+- **대시보드 로그인 정보 : 최대 7일 동안 보관하며, 로그아웃하면 바로 삭제합니다.**
+
+**Dashboard login data : Kept for up to 7 days and deleted as soon as you log out.**
+
+- **문의 기록(메일 포함) : 답변을 마친 뒤 1년 동안 보관하고 삭제합니다.**
+
+**Inquiries (including email) : Deleted 1 year after we finish replying.**
+
+- **오류 기록(운영자 채널과 위어드호스트 서버의 파일) : 생긴 날부터 90일 동안 보관하고 삭제합니다.**
+
+**Error records (operator channels and files on the WeirdHost server) : Deleted 90 days after they are created.**
 
 - **삭제 방법 : 데이터베이스의 기록과 파일은 되살릴 수 없게 지우고, 디스코드 채널의 기록은 해당 메시지를 지웁니다.**
 
@@ -258,25 +388,29 @@
 
 **Your light or dark theme and the last server you viewed are saved only in your browser.**
 
-- **브라우저 설정에서 쿠키를 막거나 지울 수 있습니다. 이 경우 대시보드에 로그인할 수 없지만, 디스코드에서는 믹시를 그대로 쓸 수 있습니다.**
+- **브라우저 설정에서 쿠키를 막거나 지울 수 있습니다. (크롬 : 설정 > 개인정보 보호 및 보안 > 인터넷 사용 기록 삭제 / 엣지 : 설정 > 개인 정보, 검색 및 서비스 > 쿠키 / 사파리 모바일 : 설정 > 앱 > Safari > 고급 > 모든 쿠키 차단) 이 경우 대시보드에 로그인할 수 없지만, 디스코드에서는 믹시를 그대로 쓸 수 있습니다.**
 
-**You can block or delete cookies in your browser settings. You won't be able to log in to the dashboard, but Mixi still works in Discord.**
+**You can block or delete cookies in your browser settings. (Chrome : Settings > Privacy and security > Delete browsing data / Edge : Settings > Privacy, search, and services > Cookies / Safari on iPhone : Settings > Apps > Safari > Advanced > Block All Cookies) You won't be able to log in to the dashboard, but Mixi still works in Discord.**
 
 *****
 
 ## 이용자의 권리 / Your rights
 
-- **언제든지 본인의 데이터를 보거나 고치거나 삭제해 달라고 하거나, 처리를 멈춰 달라고 요청할 수 있습니다. 디스코드에서 `/문의` 로 요청하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요. 본인 확인 후 10일 안에 처리하고 결과를 알려 드립니다.**
+- **언제든지 본인의 개인정보를 보거나(열람) 고치거나(정정) 삭제해 달라고 하거나, 처리를 멈춰 달라고(처리정지) 요청할 수 있습니다. 동의한 것이 있으면 언제든지 철회할 수 있습니다. 디스코드에서 `/문의` 로 요청하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요. 본인 확인 후 10일 안에 처리하고 결과를 알려 드립니다.**
 
-**You can ask at any time to see, correct or delete your data, or to stop processing it. Send a request with `/inquiry` in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life). Once we confirm it's you, we will handle it and reply within 10 days.**
+**You can ask at any time to see, correct or delete your data, or to stop processing it, and you can withdraw any consent you gave. Send a request with `/inquiry` in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life). Once we confirm it's you, we will handle it and reply within 10 days.**
 
-- **보호자(법정대리인)나 위임을 받은 사람도 대신 요청할 수 있습니다.**
+- **레벨과 주간 카드는 서버 관리자가 켜고 끌 수 있습니다. 서버에서는 켜져 있지만 본인의 기록은 남기고 싶지 않으면, 위 방법으로 처리를 멈추고 삭제해 달라고 요청할 수 있습니다.**
 
-**A parent, legal guardian or someone you authorize can also make a request for you.**
+**Server admins can turn levels and weekly cards on or off. If they are on in your server but you don't want your own activity recorded, you can ask us in the same way to stop and delete it.**
 
-- **다른 법에서 보관하도록 정한 정보는 바로 삭제하지 못할 수 있으며, 이 경우 이유를 알려 드립니다.**
+- **보호자(법정대리인)나 위임을 받은 사람도 대신 요청할 수 있습니다. 위임받은 사람은 위임장을 보내 주셔야 하며, 정당한 대리인인지 확인합니다.**
 
-**If another law requires us to keep certain data, we may not be able to delete it right away. We will tell you why.**
+**A parent, legal guardian or someone you authorize can also make a request for you. Someone you authorize must send a letter of authorization, and we will check that they may act for you.**
+
+- **「개인정보 보호법」 제35조제4항, 제37조제2항에 해당하면 열람이나 처리정지가 제한될 수 있고, 다른 법에서 수집하도록 정한 정보는 삭제하지 못할 수 있습니다. 이 경우 이유와 이의를 제기하는 방법을 알려 드립니다.**
+
+**Access or a stop request may be limited where Articles 35(4) or 37(2) of PIPA apply, and data that another law requires us to collect may not be deletable. We will tell you why and how to object.**
 
 *****
 
@@ -286,9 +420,9 @@
 
 **Mixi is not intended for children under 14 (or, in other countries, under the minimum age to use Discord), and we do not knowingly collect their data.**
 
-- **만 14세 미만의 정보가 저장된 것을 알게 되면 바로 삭제합니다. 보호자는 `/문의` 로 알려 주세요.**
+- **만 14세 미만의 정보가 저장된 것을 알게 되면 바로 삭제합니다. 보호자는 `/문의` 나 [minlife@minimin.life](mailto:minlife@minimin.life) 메일로 알려 주세요.**
 
-**If we learn that we have data from a child under 14, we will delete it right away. Parents and guardians can tell us with `/inquiry`.**
+**If we learn that we have data from a child under 14, we will delete it right away. Parents and guardians can tell us with `/inquiry` or by email at [minlife@minimin.life](mailto:minlife@minimin.life).**
 
 *****
 
@@ -302,23 +436,23 @@
 
 **The dashboard opens only after checking your Discord login and server permissions. We never receive your Discord password, and your access token is revoked right after login and never stored.**
 
-- **개인정보가 유출된 것을 알게 되면 법이 정한 기한 안에 영향을 받은 이용자와 관계 기관, Discord 에 알립니다.**
+- **개인정보가 유출·위조·변조·훼손된 것을 알게 되거나 법이 정한 유출 가능성을 알게 되면, 72시간 안에 영향을 받은 이용자에게 알립니다. 법에 따라 신고해야 하는 경우 관계 기관에도 신고하며, Discord 에도 알립니다.**
 
-**If we learn of a data breach, we will notify affected users, the authorities and Discord within the time the law requires.**
+**If we learn that personal data was leaked, altered or damaged, or that a leak is likely as defined by law, we will notify affected users within 72 hours. We will also report it to the authorities when the law requires, and tell Discord.**
 
 *****
 
 ## 담당자와 문의 / Contact
 
-- **개인정보 보호책임자 : minlife (믹시 운영자)**
+- **개인정보 보호 및 고충처리 담당 : 믹시 운영자 (minlife)**
 
-**Privacy officer : minlife (Mixi operator)**
+**Privacy and complaints contact : Mixi operator (minlife)**
 
 - **문의 : 디스코드에서 `/문의` 명령어를 사용하거나 [minlife@minimin.life](mailto:minlife@minimin.life) 로 메일을 보내 주세요.**
 
 **Contact : Use the `/inquiry` command in Discord or email [minlife@minimin.life](mailto:minlife@minimin.life).**
 
-- **당사의 답변으로 해결되지 않으면 아래 기관에 상담이나 신고를 할 수 있습니다.**
+- **믹시의 답변으로 해결되지 않으면 아래 기관에 상담이나 신고를 할 수 있습니다.**
 
 **If our answer doesn't resolve your concern, you can contact the agencies below.**
 
@@ -330,13 +464,25 @@
 
 **Korea Personal Information Dispute Mediation Committee : 1833-6972 (https://www.kopico.go.kr)**
 
+- **경찰청 : 국번 없이 182 (https://ecrm.police.go.kr)**
+
+**Korean National Police Agency : 182 (https://ecrm.police.go.kr)**
+
 *****
 
 ## 변경 안내 / Changes
 
-- **개인정보 처리방침이 바뀌면 이 문서와 위의 시행일을 수정합니다. 이용자에게 중요한 변경은 시행하기 전에 디스코드의 믹시 공지로 먼저 알려 드립니다.**
+- **개인정보 처리방침이 바뀌면 이 문서와 위의 시행일을 수정합니다. 처리 항목이나 목적처럼 이용자에게 중요한 변경은 시행하기 전에 바뀌기 전과 후를 비교해 디스코드의 믹시 공지로 알려 드립니다.**
 
-**If this policy changes, we will update this page and the effective date above. Important changes will be announced through Mixi's announcements in Discord before they take effect.**
+**If this policy changes, we will update this page and the effective date above. Important changes, such as new data items or purposes, will be announced in Mixi's Discord announcements before they take effect, showing what changed.**
+
+- **이 개인정보 처리방침은 2027-01-01부터 적용됩니다. 바로 전 버전은 2026-12-17부터 2026-12-31까지 적용되었습니다.**
+
+**This policy applies from 2027-01-01. The previous version applied from 2026-12-17 to 2026-12-31.**
+
+- **이전 버전 : [2026-12-17 ~ 2026-12-31 적용](https://github.com/korminlife/Mixi-Tos/blob/main/old/Privacy-Policy-2026-12-17.md)**
+
+**Previous version : [In effect 2026-12-17 to 2026-12-31](https://github.com/korminlife/Mixi-Tos/blob/main/old/Privacy-Policy-2026-12-17.md)**
 
 - **지난 내용은 [변경 기록](https://github.com/korminlife/Mixi-Tos/commits/main/Privacy-Policy.md)에서 볼 수 있습니다.**
 
