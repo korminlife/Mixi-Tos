@@ -12,24 +12,6 @@
 
 minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of people who use the Mixi Discord bot and web dashboard under Korea's Personal Information Protection Act (PIPA). We publish this policy under Article 30 of PIPA to explain how we handle and protect personal data and to deal with questions quickly. If the Korean and English versions differ, the Korean version applies.
 
-**목차 / Contents**
-
-- [처리 목적 / Why we process data](#처리-목적--why-we-process-data)
-- [처리 항목과 법적 근거 / Data items and legal basis](#처리-항목과-법적-근거--data-items-and-legal-basis)
-- [믹시가 저장하는 데이터 목록 / List of data we store](#믹시가-저장하는-데이터-목록--list-of-data-we-store)
-- [운영자 채널로 전송되는 기록 / Records sent to the operator's channels](#운영자-채널로-전송되는-기록--records-sent-to-the-operators-channels)
-- [저장하지 않는 데이터 / Data we do not store](#저장하지-않는-데이터--data-we-do-not-store)
-- [제3자 제공 / Sharing with others](#제3자-제공--sharing-with-others)
-- [처리위탁과 국외 이전 / Processors and overseas transfer](#처리위탁과-국외-이전--processors-and-overseas-transfer)
-- [이용자 정보를 보내지 않는 외부 서비스 / Services that receive no user information](#이용자-정보를-보내지-않는-외부-서비스--services-that-receive-no-user-information)
-- [보관 기간과 삭제 / Retention and deletion](#보관-기간과-삭제--retention-and-deletion)
-- [웹 대시보드와 쿠키 / Web dashboard and cookies](#웹-대시보드와-쿠키--web-dashboard-and-cookies)
-- [이용자의 권리 / Your rights](#이용자의-권리--your-rights)
-- [만 14세 미만 / Children under 14](#만-14세-미만--children-under-14)
-- [안전하게 지키는 방법 / How we protect data](#안전하게-지키는-방법--how-we-protect-data)
-- [담당자와 문의 / Contact](#담당자와-문의--contact)
-- [변경 안내 / Changes](#변경-안내--changes)
-
 *****
 
 ## 처리 목적 / Why we process data
@@ -62,23 +44,29 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 >
 > **The personal data below is processed without consent, as PIPA allows, and is limited to the minimum needed. The next section lists what we store in detail.**
 
-| 법적 근거 | 처리 목적 | 처리 항목 |
-| --- | --- | --- |
-| 제15조제1항제4호 (계약 체결·이행) | 본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역) | 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 |
-| 제15조제1항제4호 (계약 체결·이행) | 웹 대시보드 로그인과 권한 확인 | 디스코드 사용자 ID, 이름, 프로필 사진, 디스코드 언어, 참여한 서버 목록 |
-| 제15조제1항제4호 (계약 체결·이행) | 문의 답변 | 디스코드 문의: 사용자 ID, 서버 ID, 디스코드 언어, 전송 시각, 내용 / 메일 문의: 이메일 주소, 보낸 사람 이름, 내용 |
-| 제15조제1항제6호 (정당한 이익) | 서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기) | 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임 |
-| 제15조제1항제6호 (정당한 이익) | 오류 해결, 악용 방지, 대시보드 접근 관리 | 오류 내용에 포함된 사용자 ID, 대시보드 접속 주소(IP, 저장하지 않음), 대시보드 사용을 허용한 사람의 ID·이름과 허용한 날짜 |
-| 제15조제1항제6호 (정당한 이익) | 방송 알림 제공 | 방송인이 공개한 채널의 주소·이름·프로필 사진 주소 |
+- **본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역) : 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
 
-| Legal basis (PIPA) | Purpose | Items |
-| --- | --- | --- |
-| Art. 15(1)4 (contract) | Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation) | Discord user ID, name, avatar link, what you register or type, time of use |
-| Art. 15(1)4 (contract) | Dashboard login and permission checks | Discord user ID, name, avatar, Discord language, list of servers you're in |
-| Art. 15(1)4 (contract) | Answering inquiries | In Discord: user ID, server ID, Discord language, time sent, message / By email: email address, sender name, message |
-| Art. 15(1)6 (legitimate interests) | Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading) | Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud |
-| Art. 15(1)6 (legitimate interests) | Fixing errors, preventing abuse, managing dashboard access | User IDs in error details, dashboard IP address (not stored), ID and name of people allowed to use the dashboard and the date |
-| Art. 15(1)6 (legitimate interests) | Stream alerts | Links, names and avatar links of channels that streamers have made public |
+**Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation) : Discord user ID, name, avatar link, what you register or type, time of use — Legal basis : PIPA Art. 15(1)4 (contract)**
+
+- **웹 대시보드 로그인과 권한 확인 : 디스코드 사용자 ID, 이름, 프로필 사진, 디스코드 언어, 참여한 서버 목록 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
+
+**Dashboard login and permission checks : Discord user ID, name, avatar, Discord language, list of servers you're in — Legal basis : PIPA Art. 15(1)4 (contract)**
+
+- **문의 답변 : 디스코드 문의: 사용자 ID, 서버 ID, 디스코드 언어, 전송 시각, 내용 / 메일 문의: 이메일 주소, 보낸 사람 이름, 내용 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
+
+**Answering inquiries : In Discord: user ID, server ID, Discord language, time sent, message / By email: email address, sender name, message — Legal basis : PIPA Art. 15(1)4 (contract)**
+
+- **서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기) : 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+
+**Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading) : Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
+
+- **오류 해결, 악용 방지, 대시보드 접근 관리 : 오류 내용에 포함된 사용자 ID, 대시보드 접속 주소(IP, 저장하지 않음), 대시보드 사용을 허용한 사람의 ID·이름과 허용한 날짜 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+
+**Fixing errors, preventing abuse, managing dashboard access : User IDs in error details, dashboard IP address (not stored), ID and name of people allowed to use the dashboard and the date — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
+
+- **방송 알림 제공 : 방송인이 공개한 채널의 주소·이름·프로필 사진 주소 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+
+**Stream alerts : Links, names and avatar links of channels that streamers have made public — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
 
 - **동의가 필요한 처리를 새로 시작할 때에는 먼저 동의를 받고, 그 항목을 여기에 따로 적습니다.**
 
@@ -224,13 +212,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 >
 > **We use the Korean company below to run the bot and the web dashboard. (PIPA Article 26)**
 
-| 위탁받는 자 (수탁자) | 위탁 업무 | 처리 항목 | 보유·이용 기간 |
-| --- | --- | --- | --- |
-| 위어드호스트 (WeirdHost, 고객센터 1666-1629) | 봇과 웹 대시보드가 실행되는 서버 호스팅 | 봇과 대시보드가 실행되는 동안 서버를 거치는 정보, 대시보드 접속 주소(IP, 믹시는 저장하지 않음), 서버에 파일로 남는 오류 기록 | 서버 이용이 끝날 때까지 (오류 기록은 아래 기간까지) |
+- **위어드호스트 (WeirdHost, 고객센터 1666-1629) : 위탁 업무 - 봇과 웹 대시보드가 실행되는 서버 호스팅 / 처리 항목 - 봇과 대시보드가 실행되는 동안 서버를 거치는 정보, 대시보드 접속 주소(IP, 믹시는 저장하지 않음), 서버에 파일로 남는 오류 기록 / 보유·이용 기간 - 서버 이용이 끝날 때까지 (오류 기록은 아래 기간까지)**
 
-| Processor | Work | Items | Retention |
-| --- | --- | --- | --- |
-| WeirdHost (support 1666-1629, Korea) | Hosting the server that runs the bot and the web dashboard | Data that passes through the server while the bot and dashboard run, dashboard IP addresses (not stored by Mixi), and error records kept as files | Until we stop using the server (error records: the periods below) |
+**WeirdHost (support 1666-1629, Korea) : Work - Hosting the server that runs the bot and the web dashboard / Items - Data that passes through the server while the bot and dashboard run, dashboard IP addresses (not stored by Mixi), and error records kept as files / Retention - Until we stop using the server (error records: the periods below)**
 
 - **위어드호스트가 다시 업무를 맡기는 곳(클라우드·네트워크 업체 등)은 [위어드호스트 개인정보 처리방침](https://weirdhost.xyz/elementor-1142/)에서 볼 수 있습니다.**
 
@@ -240,17 +224,17 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 >
 > **We transfer personal data overseas as shown below, for processing and storage needed to provide the service. (PIPA Articles 26 and 28-8(1)3)**
 
-| 이전받는 자 (수탁자) · 연락처 | 이전 국가 | 이전 항목 | 이용 목적 (위탁 업무) | 이전 시기와 방법 | 보유·이용 기간 |
-| --- | --- | --- | --- | --- | --- |
-| MongoDB, Inc. (privacy@mongodb.com) | 미국 | '믹시가 저장하는 데이터 목록'의 정보 | 데이터베이스(MongoDB Atlas) 보관 | 기능을 사용할 때마다 암호화된 인터넷 연결로 전송 | 아래 '보관 기간과 삭제'의 기간까지 |
-| Discord Inc. (privacy@discord.com) | 미국 | 봇이 보내는 메시지에 포함된 정보, 운영자 채널로 전송되는 기록 | 봇 메시지 전송과 운영자 채널 기록 보관 | 기능을 사용하거나 문의·오류가 생길 때마다 암호화된 인터넷 연결로 전송 | 운영자 채널 기록은 아래 기간까지, 그 밖의 메시지는 서버나 이용자가 지울 때까지 |
-| Google LLC (googlekrsupport@google.com) | 미국 | 번역할 글, 읽어주기 채널의 메시지, 이름 읽기를 켠 경우 닉네임 | 번역(Google 번역)과 음성 변환(Google TTS) | 번역하거나 메시지를 읽을 때마다 암호화된 인터넷 연결로 전송 | 믹시는 변환 후 저장하지 않음. Google의 보관 기간은 [Google 개인정보처리방침](https://policies.google.com/privacy)을 따름 |
+- **MongoDB, Inc. (privacy@mongodb.com) : 이전 국가 - 미국 / 이전 항목 - '믹시가 저장하는 데이터 목록'의 정보 / 이용 목적 (위탁 업무) - 데이터베이스(MongoDB Atlas) 보관 / 이전 시기와 방법 - 기능을 사용할 때마다 암호화된 인터넷 연결로 전송 / 보유·이용 기간 - 아래 '보관 기간과 삭제'의 기간까지**
 
-| Recipient (processor) · Contact | Country | Items | Purpose | When and how | Retention |
-| --- | --- | --- | --- | --- | --- |
-| MongoDB, Inc. (privacy@mongodb.com) | USA | Everything in "List of data we store" | Database storage (MongoDB Atlas) | Each time a feature is used, over an encrypted internet connection | Until the periods in "Retention and deletion" below |
-| Discord Inc. (privacy@discord.com) | USA | Data in messages the bot sends, and records sent to the operator's channels | Delivering bot messages and keeping operator channel records | Each time a feature is used or an inquiry or error occurs, over an encrypted internet connection | Operator channel records: the periods below. Other messages: until the server or user deletes them |
-| Google LLC (googlekrsupport@google.com) | USA | Text to translate, messages in the chat reading channel, and nicknames if reading names is on | Translation (Google Translate) and speech (Google TTS) | Each time text is translated or read, over an encrypted internet connection | We keep nothing after conversion. Google's retention follows [Google's Privacy Policy](https://policies.google.com/privacy) |
+**MongoDB, Inc. (privacy@mongodb.com) : Country - USA / Items - Everything in "List of data we store" / Purpose - Database storage (MongoDB Atlas) / When and how - Each time a feature is used, over an encrypted internet connection / Retention - Until the periods in "Retention and deletion" below**
+
+- **Discord Inc. (privacy@discord.com) : 이전 국가 - 미국 / 이전 항목 - 봇이 보내는 메시지에 포함된 정보, 운영자 채널로 전송되는 기록 / 이용 목적 (위탁 업무) - 봇 메시지 전송과 운영자 채널 기록 보관 / 이전 시기와 방법 - 기능을 사용하거나 문의·오류가 생길 때마다 암호화된 인터넷 연결로 전송 / 보유·이용 기간 - 운영자 채널 기록은 아래 기간까지, 그 밖의 메시지는 서버나 이용자가 지울 때까지**
+
+**Discord Inc. (privacy@discord.com) : Country - USA / Items - Data in messages the bot sends, and records sent to the operator's channels / Purpose - Delivering bot messages and keeping operator channel records / When and how - Each time a feature is used or an inquiry or error occurs, over an encrypted internet connection / Retention - Operator channel records: the periods below. Other messages: until the server or user deletes them**
+
+- **Google LLC (googlekrsupport@google.com) : 이전 국가 - 미국 / 이전 항목 - 번역할 글, 읽어주기 채널의 메시지, 이름 읽기를 켠 경우 닉네임 / 이용 목적 (위탁 업무) - 번역(Google 번역)과 음성 변환(Google TTS) / 이전 시기와 방법 - 번역하거나 메시지를 읽을 때마다 암호화된 인터넷 연결로 전송 / 보유·이용 기간 - 믹시는 변환 후 저장하지 않음. Google의 보관 기간은 [Google 개인정보처리방침](https://policies.google.com/privacy)을 따름**
+
+**Google LLC (googlekrsupport@google.com) : Country - USA / Items - Text to translate, messages in the chat reading channel, and nicknames if reading names is on / Purpose - Translation (Google Translate) and speech (Google TTS) / When and how - Each time text is translated or read, over an encrypted internet connection / Retention - We keep nothing after conversion. Google's retention follows [Google's Privacy Policy](https://policies.google.com/privacy)**
 
 - **이전을 거부하는 방법 : Google 로 보내는 것을 원하지 않으면 번역 명령어를 쓰지 않고, 읽어주기 채널에 메시지를 보내지 않으면 됩니다. 이 경우 그 기능만 쓸 수 없습니다. Discord 와 MongoDB Atlas 는 봇이 동작하는 데 꼭 필요하므로, 원하지 않으면 믹시 사용을 멈추고 `/문의` 나 메일로 삭제와 처리 정지를 요청해 주세요. 이 경우 믹시의 기능을 쓸 수 없습니다.**
 

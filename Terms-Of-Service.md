@@ -12,23 +12,6 @@
 >
 > 2026-12-31까지는 [이전 버전](https://github.com/korminlife/Mixi-Tos/blob/main/old/Terms-Of-Service-2026-12-12.md)이 적용됩니다. / Until 2026-12-31, the [previous version](https://github.com/korminlife/Mixi-Tos/blob/main/old/Terms-Of-Service-2026-12-12.md) applies.
 
-**목차 / Contents**
-
-- [기본적인 조건 / Basic Conditions](#기본적인-조건--basic-conditions)
-- [용어 / Definitions](#용어--definitions)
-- [운영자의 의무 / Our responsibilities](#운영자의-의무--our-responsibilities)
-- [이용자가 지켜야 할 것 / Terms of Use](#이용자가-지켜야-할-것--terms-of-use)
-- [서버 관리자가 지켜야 할 것 / Server admins](#서버-관리자가-지켜야-할-것--server-admins)
-- [이용 제한 / Restrictions](#이용-제한--restrictions)
-- [저작권과 권리 / Copyright and rights](#저작권과-권리--copyright-and-rights)
-- [서비스 제공과 종료 / Service and shutdown](#서비스-제공과-종료--service-and-shutdown)
-- [사용 중단 / Ending your use](#사용-중단--ending-your-use)
-- [책임과 면책 / Liability](#책임과-면책--liability)
-- [알림 방법 / Notices](#알림-방법--notices)
-- [약관 변경 / Changes](#약관-변경--changes)
-- [적용되는 법과 분쟁 / Governing law and disputes](#적용되는-법과-분쟁--governing-law-and-disputes)
-- [문의 / Contact](#문의--contact)
-
 *****
 
 ## 기본적인 조건 / Basic Conditions
