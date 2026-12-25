@@ -16,9 +16,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 ## 처리 목적 / Why we process data
 
-- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 방송 알림, 읽어주기, 건의함, 잠수 표시, 카드 꾸미기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
+- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 방송 알림, 읽어주기, 건의함, 모집, 스타보드, 익명 글, 잠수 표시, 카드 꾸미기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
 
-**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, stream alert, chat reading, suggestion, AFK, card style and moderation features that users and server admins ask for.**
+**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, stream alert, chat reading, suggestion, recruiting, starboard, anonymous post, AFK, card style and moderation features that users and server admins ask for.**
 
 - **웹 대시보드 제공 : 로그인한 사람을 확인하고, 권한이 있는 서버만 보여 주기 위해 처리합니다.**
 
@@ -44,9 +44,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 >
 > **The personal data below is processed without consent, as PIPA allows, and is limited to the minimum needed. The next section lists what we store in detail.**
 
-- **본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역, 건의함, 잠수 표시, 카드 꾸미기) : 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
+- **본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역, 건의함, 모집, 익명 글, 잠수 표시, 카드 꾸미기) : 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
 
-**Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation, suggestions, AFK, card style) : Discord user ID, name, avatar link, what you register or type, time of use — Legal basis : PIPA Art. 15(1)4 (contract)**
+**Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation, suggestions, recruiting, anonymous posts, AFK, card style) : Discord user ID, name, avatar link, what you register or type, time of use — Legal basis : PIPA Art. 15(1)4 (contract)**
 
 - **웹 대시보드 로그인과 권한 확인 : 디스코드 사용자 ID, 이름, 프로필 사진, 디스코드 언어, 참여한 서버 목록 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
 
@@ -56,9 +56,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Answering inquiries : In Discord: user ID, server ID, Discord language, time sent, message / By email: email address, sender name, message — Legal basis : PIPA Art. 15(1)4 (contract)**
 
-- **서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기, 기간제 역할, 초대 순위, 고정 메시지, 통계 채널, 임베드 메시지) : 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임, 기간제 역할과 끝나는 시각, 초대한 사람과 들어온 시각·나갔는지 여부, 관리자가 저장한 보낼 이름과 프로필 사진 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+- **서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기, 기간제 역할, 초대 순위, 스타보드, 고정 메시지, 통계 채널, 임베드 메시지) : 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임, 기간제 역할과 끝나는 시각, 초대한 사람과 들어온 시각·나갔는지 여부, 관리자가 저장한 보낼 이름과 프로필 사진 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
 
-**Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading, temporary roles, invite ranking, sticky messages, stat channels, embed messages) : Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud, temporary roles and when they end, who invited a member, when they joined and whether they left, and sender names and profile pictures an admin saves — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
+**Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading, temporary roles, invite ranking, starboard, sticky messages, stat channels, embed messages) : Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud, temporary roles and when they end, who invited a member, when they joined and whether they left, and sender names and profile pictures an admin saves — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
 
 - **오류 해결, 악용 방지, 대시보드 접근 관리 : 오류 내용에 포함된 사용자 ID, 대시보드 접속 주소(IP, 저장하지 않음), 대시보드 사용을 허용한 사람의 ID·이름과 허용한 날짜 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
 
@@ -160,6 +160,18 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Suggestions : We store the author's ID and display name at the time, the suggestion text, the IDs of people who voted, and the admin's response with the ID and name of who gave it. The suggestion and its author are shown in the server's suggestion channel.**
 
+- **모집 : 모집을 만든 사람과 참가한 사람의 ID, 제목, 내용, 인원, 시작 시각을 저장합니다. 참가자는 모집 글이 올라간 채널에 표시됩니다.**
+
+**Recruiting : We store the IDs of the host and the people who joined, the title, text, size and start time. Members are shown in the channel where the post is.**
+
+- **스타보드 : 명예의 전당에 올라간 포스트와 메시지의 번호, 채널, 별 개수를 저장합니다. 명예의 전당 채널에는 포스트를 쓴 사람의 이름과 프로필 사진, 제목, 내용, 첫 사진이 표시되며, 믹시는 이 내용을 따로 저장하지 않습니다.**
+
+**Starboard : We store the IDs of the featured post and message, the channel and the star count. The hall of fame channel shows the author's name and picture and the post's title, text and first image; we do not store these ourselves.**
+
+- **익명 글 : 글 번호, 쓴 사람의 ID, 채널과 메시지 번호, 쓴 시각을 저장합니다. 글 내용은 저장하지 않습니다. 다른 멤버에게는 누가 썼는지 보이지 않지만, 서버 관리 권한이 있는 사람은 확인할 수 있습니다. 관리 로그를 켠 서버에서는 누가 확인했는지가 로그에 남습니다.**
+
+**Anonymous posts : We store the post number, the author's ID, the channel and message IDs, and the time. We do not store the text. Other members cannot see who wrote a post, but people with the Manage Server permission can check. In servers with the moderation log on, who checked is recorded there.**
+
 - **기간제 역할 : 역할을 받은 멤버와 준 사람의 ID, 역할 ID, 준 시각과 끝나는 시각을 저장합니다.**
 
 **Temporary roles : We store the IDs of the member and of who gave the role, the role ID, and when it was given and ends.**
@@ -236,9 +248,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **The exception is when a law specifically requires it or investigators ask through a legal process such as a warrant. We may then provide only what is necessary under Article 17(1)2 or 18(2) of PIPA.**
 
-- **기능의 특성상 같은 서버의 멤버나 서버 관리자에게 보이는 정보(생일, 투표 선택, 추첨 참여자, 티켓 기록, 건의, 초대 순위, 서버 로그)는 각 항목에 누가 볼 수 있는지 적었습니다.**
+- **기능의 특성상 같은 서버의 멤버나 서버 관리자에게 보이는 정보(생일, 투표 선택, 추첨 참여자, 티켓 기록, 건의, 모집 참가자, 익명 글을 쓴 사람, 초대 순위, 서버 로그)는 각 항목에 누가 볼 수 있는지 적었습니다.**
 
-**Some features show data to members or admins of the same server (birthdays, poll votes, giveaway participants, ticket records, suggestions, invite ranking, server logs). Each item in this policy says who can see it.**
+**Some features show data to members or admins of the same server (birthdays, poll votes, giveaway participants, ticket records, suggestions, recruiting members, authors of anonymous posts, invite ranking, server logs). Each item in this policy says who can see it.**
 
 *****
 
@@ -375,6 +387,18 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 - **건의함 : 서버 관리자가 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다. 건의함을 꺼도 올라온 건의는 남습니다.**
 
 **Suggestions : Kept until a server admin deletes them, and deleted right away when the bot leaves the server. Turning suggestions off keeps existing ones.**
+
+- **모집 : 모집이 끝나고 7일이 지나면 자동으로 삭제하며, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Recruiting : Deleted automatically 7 days after it ends, and right away when the bot leaves the server.**
+
+- **스타보드 : 포스트가 지워지거나 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Starboard : Deleted right away when the post is deleted or the bot leaves the server.**
+
+- **익명 글을 쓴 사람의 기록 : 쓴 날부터 90일이 지나면 자동으로 삭제하며, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Records of who wrote anonymous posts : Deleted automatically 90 days after posting, and right away when the bot leaves the server.**
 
 - **기간제 역할 : 기간이 끝나거나, 일찍 끝내거나, 멤버가 서버를 나가거나, 역할이 지워지거나, 봇이 서버에서 나가면 바로 삭제합니다.**
 
