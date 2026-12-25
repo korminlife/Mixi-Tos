@@ -16,9 +16,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 ## 처리 목적 / Why we process data
 
-- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 방송 알림, 읽어주기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
+- **디스코드 봇 기능 제공 : 음악, 레벨, 출석, 생일, 투표, 추첨, 티켓, 방송 알림, 읽어주기, 건의함, 잠수 표시, 카드 꾸미기, 서버 관리 기능을 사용자와 서버 관리자의 요청에 따라 제공하기 위해 처리합니다.**
 
-**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, stream alert, chat reading and moderation features that users and server admins ask for.**
+**Providing bot features : To provide the music, level, attendance, birthday, poll, giveaway, ticket, stream alert, chat reading, suggestion, AFK, card style and moderation features that users and server admins ask for.**
 
 - **웹 대시보드 제공 : 로그인한 사람을 확인하고, 권한이 있는 서버만 보여 주기 위해 처리합니다.**
 
@@ -44,9 +44,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 >
 > **The personal data below is processed without consent, as PIPA allows, and is limited to the minimum needed. The next section lists what we store in detail.**
 
-- **본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역) : 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
+- **본인이 직접 사용하는 기능 제공 (생일, 재생목록·좋아요, 노래 신청, 출석, 투표, 추첨, 티켓, 개인 음성방, 번역, 건의함, 잠수 표시, 카드 꾸미기) : 디스코드 사용자 ID, 이름, 프로필 사진 주소, 직접 등록하거나 입력한 내용, 이용 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
 
-**Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation) : Discord user ID, name, avatar link, what you register or type, time of use — Legal basis : PIPA Art. 15(1)4 (contract)**
+**Features you use yourself (birthday, playlists and likes, song requests, attendance, polls, giveaways, tickets, personal voice rooms, translation, suggestions, AFK, card style) : Discord user ID, name, avatar link, what you register or type, time of use — Legal basis : PIPA Art. 15(1)4 (contract)**
 
 - **웹 대시보드 로그인과 권한 확인 : 디스코드 사용자 ID, 이름, 프로필 사진, 디스코드 언어, 참여한 서버 목록 — 법적 근거 : 「개인정보 보호법」 제15조제1항제4호 (계약 체결·이행)**
 
@@ -56,9 +56,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Answering inquiries : In Discord: user ID, server ID, Discord language, time sent, message / By email: email address, sender name, message — Legal basis : PIPA Art. 15(1)4 (contract)**
 
-- **서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기) : 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+- **서버 관리자가 켠 서버 운영 기능 제공 (레벨, 주간 카드, 경고, 로그, 환영·퇴장 메시지, 자동 역할, 입장 인증, 읽어주기, 기간제 역할, 초대 순위, 고정 메시지, 통계 채널, 임베드 메시지) : 디스코드 사용자 ID, 이름, 경험치·레벨, 메시지 수, 음성 채널 이용 시간, 경고 사유와 날짜, 로그에 표시되는 메시지와 입장·퇴장·초대 정보, 계정 생성일, 읽어줄 메시지와 닉네임, 기간제 역할과 끝나는 시각, 초대한 사람과 들어온 시각·나갔는지 여부, 관리자가 저장한 보낼 이름과 프로필 사진 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
 
-**Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading) : Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
+**Server features a server admin turns on (levels, weekly card, warnings, logs, welcome and leave messages, auto roles, verification, chat reading, temporary roles, invite ranking, sticky messages, stat channels, embed messages) : Discord user ID, name, XP and level, message count, voice time, warning reason and date, messages and join/leave/invite details shown in logs, account creation date, messages and nicknames read aloud, temporary roles and when they end, who invited a member, when they joined and whether they left, and sender names and profile pictures an admin saves — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
 
 - **오류 해결, 악용 방지, 대시보드 접근 관리 : 오류 내용에 포함된 사용자 ID, 대시보드 접속 주소(IP, 저장하지 않음), 대시보드 사용을 허용한 사람의 ID·이름과 허용한 날짜 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
 
@@ -67,6 +67,10 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 - **방송 알림 제공 : 방송인이 공개한 채널의 주소·이름·프로필 사진 주소 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
 
 **Stream alerts : Links, names and avatar links of channels that streamers have made public — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
+
+- **잠수 중인 사람에게 멘션 알려 주기 : 잠수 중인 사람을 멘션한 사람의 디스코드 사용자 ID, 채널, 메시지 링크, 시각 — 법적 근거 : 「개인정보 보호법」 제15조제1항제6호 (정당한 이익)**
+
+**Telling AFK users who mentioned them : The Discord user ID of the person who mentioned them, the channel, message link and time — Legal basis : PIPA Art. 15(1)6 (legitimate interests)**
 
 - **동의가 필요한 처리를 새로 시작할 때에는 먼저 동의를 받고, 그 항목을 여기에 따로 적습니다.**
 
@@ -136,6 +140,38 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Weekly card : Only in servers with weekly cards on, we store each member's message count and voice time for the week, how many members joined and left, and the titles and play counts of songs played. We never store message text.**
 
+- **통계 채널 : 통계 채널을 만든 서버에서만, 그 채널의 ID와 종류, 보여 줄 숫자 종류, 이름 틀을 저장합니다. 숫자는 저장하지 않고 그때그때 셉니다.**
+
+**Stat channels : Only in servers that create them, we store the channel's ID and type, which number it shows, and its name format. The numbers themselves are counted live and not stored.**
+
+- **임베드 메시지 : 서버 관리자가 「다른 이름으로 보내기」 에 저장한 이름과 프로필 사진 주소, 대시보드에서 올린 프로필 사진(256×256 크기로 바꾼 그림)을 저장합니다. 올린 프로필 사진은 디스코드가 보여 줄 수 있도록 주소를 아는 누구나 볼 수 있습니다. 보낸 메시지의 내용과 첨부 사진은 디스코드로 전송되며, 믹시 데이터베이스에는 저장하지 않습니다.**
+
+**Embed messages : We store the names and profile picture links a server admin saves for "send as a custom name", and profile pictures uploaded from the dashboard (resized to 256×256). Anyone with the link can see an uploaded profile picture, so that Discord can show it. The text and images of sent messages go to Discord and are not stored in our database.**
+
+- **고정 메시지 : 서버 관리자가 정한 채널, 제목, 내용, 순서와 지금 올라가 있는 메시지 번호를 저장합니다. 채널에 올라오는 다른 메시지의 내용은 저장하지 않습니다.**
+
+**Sticky messages : We store the channel, title, text and order a server admin sets, and the ID of the posted message. We do not store the text of other messages in the channel.**
+
+- **잠수 표시 : `/잠수` 를 쓴 사람의 ID, 적은 이유, 시작 시각, 바꾸기 전 별명, 그리고 잠수 중에 그 사람을 멘션한 최근 10개 메시지의 보낸 사람 ID, 채널, 메시지 링크, 시각을 저장합니다. 메시지 내용은 저장하지 않습니다.**
+
+**AFK : When you use `/afk`, we store your ID, the reason you wrote, when it started, your nickname before it changed, and for the last 10 messages that mentioned you while away, the sender's ID, channel, message link and time. We never store message text.**
+
+- **건의함 : 올린 사람의 ID와 그때의 표시 이름, 건의 내용, 찬성·반대를 누른 사람의 ID, 관리자의 답변과 답한 사람의 ID·이름을 저장합니다. 건의 내용과 올린 사람은 서버의 건의 채널에 표시됩니다.**
+
+**Suggestions : We store the author's ID and display name at the time, the suggestion text, the IDs of people who voted, and the admin's response with the ID and name of who gave it. The suggestion and its author are shown in the server's suggestion channel.**
+
+- **기간제 역할 : 역할을 받은 멤버와 준 사람의 ID, 역할 ID, 준 시각과 끝나는 시각을 저장합니다.**
+
+**Temporary roles : We store the IDs of the member and of who gave the role, the role ID, and when it was given and ends.**
+
+- **초대 순위 : 서버 관리자가 초대 순위를 켠 서버에서만, 들어온 사람과 그 사람을 초대한 사람의 ID, 들어온 시각, 서버를 나갔는지 여부를 저장합니다. 누가 몇 명을 초대했는지는 서버 멤버가 볼 수 있습니다.**
+
+**Invite ranking : Only in servers where an admin turned it on, we store the IDs of the person who joined and of who invited them, when they joined, and whether they left. Server members can see how many people each member invited.**
+
+- **카드 꾸미기 : 운영자가 허락한 사람만 쓸 수 있습니다. 대시보드에서 고른 카드 모양(색, 바탕, 무늬, 프로필 테두리와 장식, 이름 효과, 칭호 등)을 ID와 함께 저장하며, 모든 서버에서 같은 모양으로 보입니다. 사진은 받지 않습니다.**
+
+**Card style : Only people the operator allows can use it. We store the look you pick on the dashboard (colors, background, pattern, avatar border and decoration, name effect, title and so on) with your ID, and it looks the same in every server. We don't accept photos.**
+
 - **자동 차단 : 디스코드의 자동 차단(AutoMod) 기능을 설정만 해 줍니다. 막힌 메시지를 믹시가 읽거나 저장하지 않으며, 금지어 목록은 디스코드에 저장됩니다.**
 
 **Auto block : Mixi only sets up Discord's own AutoMod. Mixi does not read or store blocked messages, and the word list is stored by Discord.**
@@ -144,9 +180,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Tickets : So admins can see past tickets, we store the ticket name, the IDs and names of who opened and closed it, when it was opened and closed, the message count and a link to the transcript file. The conversation is sent as a file to the channel the server chose; we do not keep it in our database.**
 
-- **대시보드 사용 허용 목록 : 운영자가 대시보드 사용을 허용한 사람의 ID와 이름, 허용한 날짜를 저장합니다.**
+- **대시보드 사용 허용 목록 : 운영자가 대시보드 사용을 허용한 사람의 ID와 이름, 허용한 날짜, 카드 꾸미기와 스킨을 허락했는지를 저장합니다.**
 
-**Dashboard access list : We store the ID and name of people the operator allows to use the dashboard, and the date.**
+**Dashboard access list : We store the ID and name of people the operator allows to use the dashboard, the date, and whether card style and skins are allowed.**
 
 *****
 
@@ -176,13 +212,13 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **Server logs : When a server admin turns logs on, deleted or edited messages, joins and leaves, and moderation actions are posted to that server's log channel. We do not keep them in our database.**
 
-- **멤버 입장 · 퇴장 정보는 환영 메시지, 퇴장 메시지, 자동 역할, 기록 정리, 주간 카드의 입장 · 퇴장 수에만 사용하고 바로 버립니다.**
+- **멤버 입장 · 퇴장 정보는 환영 메시지, 퇴장 메시지, 자동 역할, 기록 정리, 주간 카드의 입장 · 퇴장 수에만 사용하고 바로 버립니다. 다만 초대 순위를 켠 서버에서는 위 목록에 적은 정보를 저장합니다.**
 
-**Member join and leave events are used only for welcome messages, leave messages, auto roles, data cleanup and the join/leave counts on weekly cards, then discarded right away.**
+**Member join and leave events are used only for welcome messages, leave messages, auto roles, data cleanup and the join/leave counts on weekly cards, then discarded right away. In servers with invite ranking on, however, we store what is listed above.**
 
-- **입장 로그를 켠 서버에서는 초대한 사람과 초대 링크, 계정 생성일을 로그 채널에 보여 줍니다. 초대 링크 정보는 비교를 위해 메모리에만 잠시 두고 저장하지 않습니다.**
+- **입장 로그를 켠 서버에서는 초대한 사람과 초대 링크, 계정 생성일을 로그 채널에 보여 줍니다. 초대 링크 정보는 비교를 위해 메모리에만 잠시 두고 저장하지 않습니다. 초대 순위를 켠 서버에서도 초대 링크는 저장하지 않고 초대한 사람만 저장합니다.**
 
-**In servers with the join log on, the inviter, invite link and account creation date are shown in the log channel. Invite link data is held in memory only for comparison and never stored.**
+**In servers with the join log on, the inviter, invite link and account creation date are shown in the log channel. Invite link data is held in memory only for comparison and never stored. Even with invite ranking on, we store only who invited someone, not the invite link.**
 
 - **접속 주소(IP) : 디스코드에서 봇을 사용할 때에는 접속 주소를 받지 않습니다. 웹 대시보드에서는 요청이 지나치게 많은지 확인하는 동안만 메모리에 두고 저장하지 않습니다.**
 
@@ -200,9 +236,9 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **The exception is when a law specifically requires it or investigators ask through a legal process such as a warrant. We may then provide only what is necessary under Article 17(1)2 or 18(2) of PIPA.**
 
-- **기능의 특성상 같은 서버의 멤버나 서버 관리자에게 보이는 정보(생일, 투표 선택, 추첨 참여자, 티켓 기록, 서버 로그)는 각 항목에 누가 볼 수 있는지 적었습니다.**
+- **기능의 특성상 같은 서버의 멤버나 서버 관리자에게 보이는 정보(생일, 투표 선택, 추첨 참여자, 티켓 기록, 건의, 초대 순위, 서버 로그)는 각 항목에 누가 볼 수 있는지 적었습니다.**
 
-**Some features show data to members or admins of the same server (birthdays, poll votes, giveaway participants, ticket records, server logs). Each item in this policy says who can see it.**
+**Some features show data to members or admins of the same server (birthdays, poll votes, giveaway participants, ticket records, suggestions, invite ranking, server logs). Each item in this policy says who can see it.**
 
 *****
 
@@ -268,9 +304,17 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 
 **LRCLIB (lrclib.net) : Song title and artist used to find lyrics**
 
+- **jsDelivr (cdn.jsdelivr.net) : 공지사항 카드에 그릴 이모지 그림의 번호만 전송합니다.**
+
+**jsDelivr (cdn.jsdelivr.net) : Only the code of each emoji image drawn on announcement cards**
+
 - **한국 디스코드 리스트 (koreanbots.dev) : 믹시가 들어간 서버 수만 전송**
 
 **Korean Discord List (koreanbots.dev) : Only the number of servers Mixi is in**
+
+- **임베드 메시지의 사진 주소 : 대시보드에서 임베드 메시지에 사진 주소를 넣으면, 미리보기를 위해 브라우저가 그 주소에 직접 접속합니다.**
+
+**Image links in embed messages : When you add an image link to an embed message on the dashboard, your browser connects directly to that address to show the preview.**
 
 - **브라우저가 이미지 서버에 직접 접속할 때에는 일반적인 웹사이트 접속처럼 접속 주소(IP)와 브라우저 정보가 해당 서비스에 전달될 수 있습니다.**
 
@@ -311,6 +355,38 @@ minlife, the operator of Mixi ("Mixi", "we"), handles the personal data of peopl
 - **주간 카드 : 3주가 지나면 자동으로 삭제합니다. 서버를 나간 멤버의 기록은 바로 지우고, 주간 카드를 끄거나 봇이 서버에서 나가면 그 서버의 기록을 모두 바로 삭제합니다.**
 
 **Weekly card : Deleted automatically after 3 weeks. A member's stats are deleted once they leave the server, and all of a server's stats are deleted right away when weekly cards are turned off or the bot leaves.**
+
+- **통계 채널 : 서버 관리자가 지우거나 채널이 지워질 때까지 보관합니다.**
+
+**Stat channels : Kept until a server admin removes them or the channel is deleted.**
+
+- **임베드 메시지 : 저장한 이름과 사진 주소는 서버 관리자가 지울 때까지 보관합니다. 올린 프로필 사진은 그 사진으로 보낸 메시지에 계속 보이도록 남겨 두며, 봇이 서버에서 나가면 바로 삭제합니다. 요청하면 그 전에도 삭제합니다.**
+
+**Embed messages : Saved names and picture links are kept until a server admin removes them. Uploaded profile pictures are kept so messages sent with them keep showing them, and are deleted right away when the bot leaves the server, or sooner if you ask.**
+
+- **고정 메시지 : 서버 관리자가 지우거나 채널이 지워질 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Sticky messages : Kept until a server admin deletes them or the channel is deleted, and deleted right away when the bot leaves the server.**
+
+- **잠수 표시 : 다시 채팅해서 잠수가 풀리면 바로 삭제합니다. 서버를 나가거나 봇이 서버에서 나가도 바로 삭제합니다.**
+
+**AFK : Deleted as soon as you chat again and come back. Also deleted right away when you leave the server or the bot leaves.**
+
+- **건의함 : 서버 관리자가 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다. 건의함을 꺼도 올라온 건의는 남습니다.**
+
+**Suggestions : Kept until a server admin deletes them, and deleted right away when the bot leaves the server. Turning suggestions off keeps existing ones.**
+
+- **기간제 역할 : 기간이 끝나거나, 일찍 끝내거나, 멤버가 서버를 나가거나, 역할이 지워지거나, 봇이 서버에서 나가면 바로 삭제합니다.**
+
+**Temporary roles : Deleted right away when the time ends, the role is ended early, the member leaves, the role is deleted, or the bot leaves.**
+
+- **초대 순위 : 서버 관리자가 기록을 지울 때까지 보관하며, 봇이 서버에서 나가면 바로 삭제합니다. 초대 순위를 꺼도 센 기록은 남습니다.**
+
+**Invite ranking : Kept until a server admin clears it, and deleted right away when the bot leaves the server. Turning it off keeps existing counts.**
+
+- **카드 꾸미기 : 대시보드 카드 꾸미기의 「처음 모양으로」 버튼을 누르면 바로 삭제합니다.**
+
+**Card style : Deleted right away when you press "Reset" on the dashboard's Card style page.**
 
 - **생일 : `/생일 삭제` 로 직접 삭제할 때까지 보관합니다.**
 

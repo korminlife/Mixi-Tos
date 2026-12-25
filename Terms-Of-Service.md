@@ -92,9 +92,13 @@
 
 **Do not exploit bugs or vulnerabilities in Mixi. If you find one, please report it with `/inquiry`.**
 
-- **믹시의 기능(공지, 투표, 환영 메시지, 읽어주기 등)을 이용해 다른 사람을 괴롭히거나, 법을 어기는 내용 또는 아래 '이용 제한'에 적힌 내용을 퍼뜨려서는 안 됩니다.**
+- **믹시의 기능(공지, 임베드 메시지, 고정 메시지, 투표, 건의함, 환영 메시지, 읽어주기 등)을 이용해 다른 사람을 괴롭히거나, 법을 어기는 내용 또는 아래 '이용 제한'에 적힌 내용을 퍼뜨려서는 안 됩니다.**
 
-**Do not use Mixi's features (announcements, polls, welcome messages, chat reading, etc.) to harass others or spread illegal content or anything listed under "Restrictions" below.**
+**Do not use Mixi's features (announcements, embed messages, sticky messages, polls, suggestions, welcome messages, chat reading, etc.) to harass others or spread illegal content or anything listed under "Restrictions" below.**
+
+- **임베드 메시지의 '다른 이름으로 보내기'로 다른 사람, 디스코드, 믹시 운영자, 회사나 단체인 것처럼 속여서는 안 됩니다.**
+
+**Do not use "send as a custom name" in embed messages to impersonate another person, Discord, Mixi's operator, or any company or organization.**
 
 - **다른 사람의 저작권을 침해하는 콘텐츠를 재생하거나 올려서는 안 됩니다. 음악 기능으로 재생하는 콘텐츠의 저작권과 이용 조건은 각 제공처(YouTube, Spotify 등)를 따릅니다. 이용자가 이를 어겨 생긴 문제는 어긴 이용자에게 책임이 있으며, 운영자가 법에 따라 지는 책임까지 이용자에게 넘기지는 않습니다.**
 
@@ -112,17 +116,21 @@
 
 ## 서버 관리자가 지켜야 할 것 / Server admins
 
-- **믹시를 추가한 서버 관리자는 멤버에게 믹시를 사용한다는 사실과 로그·읽어주기·레벨·주간 카드 같은 기능이 켜져 있다는 것을 알려 주세요.**
+- **믹시를 추가한 서버 관리자는 멤버에게 믹시를 사용한다는 사실과 로그·읽어주기·레벨·주간 카드·초대 순위 같은 기능이 켜져 있다는 것을 알려 주세요.**
 
-**Server admins who add Mixi should let members know that Mixi is in use and that features such as logs, chat reading, levels and weekly cards are turned on.**
+**Server admins who add Mixi should let members know that Mixi is in use and that features such as logs, chat reading, levels, weekly cards and invite ranking are turned on.**
 
-- **경고, 로그, 티켓, 자동 역할 등 관리 기능을 어떻게 설정하고 사용할지는 서버 관리자가 정하며, 그 결정에 대한 책임도 서버 관리자에게 있습니다. 믹시의 오류로 생긴 문제는 여기에 들어가지 않습니다.**
+- **경고, 로그, 티켓, 자동 역할, 기간제 역할 등 관리 기능을 어떻게 설정하고 사용할지는 서버 관리자가 정하며, 그 결정에 대한 책임도 서버 관리자에게 있습니다. 믹시의 오류로 생긴 문제는 여기에 들어가지 않습니다.**
 
-**Server admins decide how to set up and use moderation features such as warnings, logs, tickets and auto roles, and are responsible for those decisions. This does not cover problems caused by errors in Mixi.**
+**Server admins decide how to set up and use moderation features such as warnings, logs, tickets, auto roles and temporary roles, and are responsible for those decisions. This does not cover problems caused by errors in Mixi.**
 
-- **믹시로 알게 된 멤버의 정보(로그, 경고, 티켓, 투표, 생일 등)는 서버를 운영하는 데에만 사용하고, 다른 곳에 퍼뜨려서는 안 됩니다.**
+- **대시보드에서 보내는 임베드 메시지, 고정 메시지, 예약 공지의 내용과 사진, 보내는 이름은 서버 관리자가 정하며, 그 내용에 대한 책임도 서버 관리자에게 있습니다.**
 
-**Use member information you see through Mixi (logs, warnings, tickets, polls, birthdays, etc.) only to run your server, and do not spread it elsewhere.**
+**Server admins choose the text, images and sender name of embed messages, sticky messages and scheduled posts sent from the dashboard, and are responsible for them.**
+
+- **믹시로 알게 된 멤버의 정보(로그, 경고, 티켓, 투표, 생일, 건의, 초대 순위 등)는 서버를 운영하는 데에만 사용하고, 다른 곳에 퍼뜨려서는 안 됩니다.**
+
+**Use member information you see through Mixi (logs, warnings, tickets, polls, birthdays, suggestions, invite ranking, etc.) only to run your server, and do not spread it elsewhere.**
 
 *****
 
@@ -196,6 +204,10 @@
 
 **Mixi is free and has no paid features. If we ever add any, we will first explain the price, cancellation and refund rules as the law requires and ask for your consent.**
 
+- **웹 대시보드와 카드 꾸미기는 운영자가 허락한 사람만 쓸 수 있으며, 잠긴 스킨도 돈을 받지 않고 허락합니다. 본 약관을 어기거나 기능을 바꾸거나 중단해야 하면 허락을 취소할 수 있고, 이때 이유를 알려 드립니다. 카드 꾸미기 허락이 취소되면 카드는 기본 모양으로 보입니다.**
+
+**The web dashboard and card style are available only to people the operator allows, and locked skins are also granted without charge. We may withdraw access if these terms are broken or a feature has to change or stop, and we will tell you why. If card style access is withdrawn, your cards go back to the default look.**
+
 - **기능 개선, 외부 서비스의 변경, 법이나 디스코드 정책의 변경, 보안 문제 같은 이유가 있으면 기능을 추가·변경·중단할 수 있습니다. 이용자에게 중요한 기능을 바꾸거나 중단할 때에는 이유와 함께 디스코드의 믹시 공지로 먼저 알려 드립니다.**
 
 **We may add, change or stop features for reasons such as improvements, changes to outside services, changes to the law or Discord's policies, or security. We announce important changes and the reason in advance through Mixi's announcements in Discord.**
@@ -240,17 +252,17 @@
 
     **Text, images, music or chat reading content that users post or spread through Mixi**
 
-  - **서버 관리자의 설정이나 결정(경고, 추방, 차단, 역할, 로그, 티켓, 입장 인증, 자동 차단 등)**
+  - **서버 관리자의 설정이나 결정(경고, 추방, 차단, 역할, 로그, 티켓, 입장 인증, 자동 차단, 임베드 메시지 등)**
 
-    **Settings or decisions made by server admins, such as warnings, kicks, bans, roles, logs, tickets, verification and auto block**
+    **Settings or decisions made by server admins, such as warnings, kicks, bans, roles, logs, tickets, verification, auto block and embed messages**
 
   - **추첨 상품을 받지 못했거나 상품에 문제가 있는 경우(운영자가 직접 연 추첨은 제외)**
 
     **Giveaway prizes that are not delivered or have problems (except giveaways we run ourselves)**
 
-  - **알림, 예약 공지, 생일 축하, 투표 마감 등이 늦거나 빠진 경우**
+  - **알림, 예약 공지, 생일 축하, 투표 마감, 기간제 역할 해제, 통계 채널의 숫자 변경 등이 늦거나 빠진 경우**
 
-    **Alerts, scheduled posts, birthday messages or poll endings that are late or missed**
+    **Alerts, scheduled posts, birthday messages, poll endings, temporary role removals or stat channel updates that are late or missed**
 
   - **번역, 환율, 가사, 검색 결과 등 외부에서 가져온 정보가 틀린 경우**
 
